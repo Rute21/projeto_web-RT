@@ -1,0 +1,29 @@
+/*
+seletor{
+    propriedade: valor;
+    propriedade: valor;
+}
+*/
+
+h3{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing:5px;
+    color: rgba(196, 110, 5, 0.829);
+}
+
+p{
+    font-family: Helvetica;
+    text-align: justify;
+    line-height: 35px;
+    color: rgb(128, 79, 19);
+}
+
+#paragrafo01{
+    margin-left:250px;
+}  
+
+#paragrafo02{
+     margin-right:300px;
+     background-color: blanchedalmond;
+}
