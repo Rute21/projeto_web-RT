@@ -1,0 +1,66 @@
+#div-form{
+    width: 500px;
+    min-height:600px;
+    margin:20px auto;
+    padding: 20px;
+    background-color: rgb(178, 199, 139);
+    border-radius: 8px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h3{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+#form{
+    background-color: rgb(195, 214, 196);
+    padding: 10px;
+}
+
+label{
+    display: block;
+    margin: 15px 0px;
+    text-transform:initial;
+    letter-spacing:2px;
+    font-size: 1.3em;
+}
+.input-vl01,.input-vl02{
+    height: 40px;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 1.2em;
+}
+ .input-vl02{
+    width:250px;
+ }
+
+ input[type="radio"], input[type="checkbox"]{
+    width: 25px;
+    height: 16px;
+    cursor: pointer;
+ }
+
+ textarea{
+    width: 400px;
+    height: 100px;
+    padding: 20px;
+    resize: none;
+ }
+
+ #div-btn{
+    margin: 20px 0px;
+
+ }
+
+ button{
+    width: 140px;
+    height: 30px;
+    cursor: pointer;
+    background-color: rgb(176, 202, 193);
+ }
+
+ input::placeholder,textarea::placeholder{
+    color: rgb(110, 165, 147);
+ }
